@@ -48,7 +48,7 @@ Adding only this connector makes the server's tools available; it does not insta
 
 Choose the marketplace from the user's request, links, identifiers and region. If it is unclear, ask which marketplace they want and offer TikTok Shop as an option. Do not assume Shopee or silently switch a requested marketplace.
 
-The configured research tools cover Shopee, TikTok Shop, Tokopedia, Lazada, Blibli, Temu, Amazon and Alibaba, with additional affiliate and cross-market research workflows. Operations and country coverage vary by tool; a marketplace name does not imply every feature or country is supported. See the [routing reference](https://github.com/datapinter/claude-plugin/blob/master/skills/datapinter-research/references/tool-routing.md).
+The configured research tools cover Shopee, TikTok Shop, Tokopedia, Lazada, Blibli, Temu, Amazon, Alibaba, 1688, AliExpress, Daraz and Miravia, with additional affiliate and cross-market research workflows. Operations and country coverage vary by tool; a marketplace name does not imply every feature or country is supported. See the [routing reference](https://github.com/datapinter/claude-plugin/blob/master/skills/datapinter-research/references/tool-routing.md).
 
 ## Limits and boundaries
 

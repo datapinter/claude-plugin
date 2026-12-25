@@ -15,7 +15,7 @@ Use the connected DataPinter tools from this plugin’s `datapinter` MCP server 
 
 ## Sellers, categories and affiliates
 
-For seller research, search for the seller first unless the user supplied a valid identifier. Preserve identifier strings and numeric precision. TiktokStoreProduct specifically requires shopId from TiktokStoreSearch as a string in the same region; names, @handles and URLs do not work. The TiktokWeb tools use their own identifiers and country inputs; do not interchange the two sources.
+For seller research, search for the seller first unless the user supplied a valid identifier. Preserve identifier strings and numeric precision. TiktokStoreProduct specifically requires shopId from TiktokStoreSearch as a string in the same region; names, @handles and URLs do not work. The TiktokWeb tools use their own identifiers and country inputs; do not interchange the two sources. Daraz and Miravia store search does not return the slug needed to list a seller's products, and AliExpress has no store search; follow the steps in tool routing.
 
 For category research, use actual category IDs or paths from the user or returned data. TemuCategoryList with no parentPath lists top-level categories. Request children using a returned path. Do not invent category IDs for marketplaces without category discovery.
 
